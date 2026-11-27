@@ -1,0 +1,110 @@
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/Newsreader-italic-latin-905125.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/Newsreader-italic-latin-ext-c74ec7.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/Newsreader-normal-latin-b76914.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/Newsreader-normal-latin-ext-d8c865.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Libre Franklin";
+  src: url("fonts/LibreFranklin-normal-latin-ext-841913.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Libre Franklin";
+  src: url("fonts/LibreFranklin-normal-latin-f2d133.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0}
+img,iframe{max-width:100%;border:0}
+iframe{width:100%;aspect-ratio:16/9;height:auto;display:block;background:#111}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:.5rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+.embed{margin:2rem 0}
+.embed figcaption{margin-top:.6rem;font-size:.92rem}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+:root{
+  --ink:#1c1510;--paper:#f4ead8;--rule:#7a1f2b;--faint:#c9b79a;
+  --card:#fffaf1;--muted:#5c5146;--link:#7a1f2b;
+}
+html{background:var(--paper)}
+body{
+  font-family:"Newsreader",Georgia,"Times New Roman",serif;
+  font-size:21px;line-height:1.55;color:var(--ink);
+  background:
+    linear-gradient(90deg,transparent 59px,rgba(122,31,43,.18) 59px,rgba(122,31,43,.18) 60px,transparent 60px),
+    repeating-linear-gradient(180deg,transparent 0 31px,rgba(28,21,16,.045) 31px 32px),
+    var(--paper);
+  background-attachment:fixed;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.4rem 4rem 4.2rem}
+.site-head{padding:1.6rem 0 1.2rem;border-bottom:1px solid var(--rule)}
+.brand{font-family:"Libre Franklin",system-ui,sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rule);text-decoration:none}
+.brand-title{display:block;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:2rem;letter-spacing:0;text-transform:none;color:var(--ink);margin-top:.35rem;line-height:1.15}
+.sub{margin:.35rem 0 0;color:var(--muted);font-size:1.05rem}
+nav.main{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:1rem;font-family:"Libre Franklin",system-ui,sans-serif;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+nav.main a{text-decoration:none;color:var(--muted);border-bottom:1px solid transparent}
+nav.main a[aria-current="page"],nav.main a:hover{color:var(--rule);border-color:var(--rule)}
+.kicker{font-family:"Libre Franklin",system-ui,sans-serif;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rule);margin:2.2rem 0 .6rem}
+h1{font-weight:700;font-size:2.55rem;line-height:1.12;margin:.2rem 0 1rem;font-feature-settings:"liga","kern"}
+h2{font-size:1.55rem;margin:2.2rem 0 .7rem;font-style:italic;font-weight:700}
+h3{font-size:1.15rem;margin:1.6rem 0 .4rem}
+.lead{font-size:1.22rem;line-height:1.5}
+p{margin:0 0 1.05em}
+.drop::first-letter{float:left;font-size:4.4rem;line-height:.8;padding:.1rem .45rem 0 0;color:var(--rule);font-weight:700}
+.cedula{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:.8rem 0;margin:1.4rem 0 1.8rem;font-family:"Libre Franklin",system-ui,sans-serif;font-size:.86rem;color:var(--muted);display:grid;grid-template-columns:repeat(2,1fr);gap:.35rem 1rem}
+.cedula strong{color:var(--ink);font-weight:700}
+blockquote{margin:1.6rem 0;padding:0 0 0 1.2rem;border-left:3px solid var(--rule);font-style:italic;color:#3a2f28}
+.grid-cards{display:grid;gap:1rem;margin:1.5rem 0}
+.card{background:var(--card);border:1px solid var(--faint);padding:1.1rem 1.2rem;box-shadow:2px 3px 0 rgba(28,21,16,.05)}
+.card h2,.card h3{margin-top:0}
+.card a{color:var(--link);text-decoration:none}
+.card a:hover{text-decoration:underline}
+ol.indice,ul.indice{list-style:none;padding:0;margin:0}
+ol.indice li,ul.indice li{border-bottom:1px dotted var(--faint);padding:.45rem 0;display:flex;justify-content:space-between;gap:1rem}
+ol.indice a,ul.indice a{text-decoration:none}
+ol.indice a:hover,ul.indice a:hover{color:var(--rule)}
+.meta{color:var(--muted);font-family:"Libre Franklin",system-ui,sans-serif;font-size:.8rem}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0;font-size:.95rem}
+footer.site{margin-top:3.5rem;padding-top:1.2rem;border-top:1px solid var(--rule);font-size:.92rem;color:var(--muted)}
+footer.site a{color:var(--rule)}
+.crumb{font-family:"Libre Franklin",system-ui,sans-serif;font-size:.78rem;color:var(--muted);margin:1.2rem 0 0}
+.crumb a{color:var(--muted)}
+.ornament{text-align:center;color:var(--rule);letter-spacing:.4em;margin:2rem 0;font-size:.9rem}
+@media (max-width:720px){
+  body{background-image:none;font-size:19px}
+  .wrap{padding:0 1.1rem 3rem}
+  h1{font-size:2rem}
+  .cedula{grid-template-columns:1fr}
+}
